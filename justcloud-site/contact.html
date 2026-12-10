@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-scheme="overcast">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — JustCloud</title>
+<meta name="description" content="Exclusive beats, custom production and collabs. Send JustCloud the brief.">
+<meta name="theme-color" content="#0A0D12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact — JustCloud">
+<meta property="og:description" content="Exclusive beats, custom production and collabs. Send JustCloud the brief.">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&family=DM+Mono:wght@400;500&family=Grenze:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+<svg class="grain" aria-hidden="true"><filter id="paperNav"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#paperNav)"/></svg>
+<div class="pad-x nav__inner">
+<a class="nav__logo f-anton" href="index.html" aria-label="JustCloud, home">JUSTCLOUD<sup aria-hidden="true">®</sup></a>
+<nav class="nav__links f-mono" aria-label="Main">
+<a class="nav__link" href="index.html#store">Beats<svg class="scribble" aria-hidden="true" viewBox="0 0 100 12" preserveAspectRatio="none"><path pathLength="1" d="M2 8 C20 3, 40 11, 60 5 S88 3, 98 7"/></svg></a>
+<a class="nav__link" href="index.html#about">About<svg class="scribble" aria-hidden="true" viewBox="0 0 100 12" preserveAspectRatio="none"><path pathLength="1" d="M2 8 C20 3, 40 11, 60 5 S88 3, 98 7"/></svg></a>
+<a class="nav__link" href="index.html#collab">Collab<svg class="scribble" aria-hidden="true" viewBox="0 0 100 12" preserveAspectRatio="none"><path pathLength="1" d="M2 8 C20 3, 40 11, 60 5 S88 3, 98 7"/></svg></a>
+<a class="stamp" href="contact.html" aria-current="page">Contact</a>
+</nav>
+</div>
+</header>
+
+<main id="main" class="contact">
+
+<section class="contact__panel" aria-label="Intro">
+<svg class="grain" aria-hidden="true"><filter id="grainPanel"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#grainPanel)"/></svg>
+<div style="display: flex; flex-direction: column; gap: clamp(32px, 3.4vw, 48px)">
+<h1 class="contact__title f-anton"><span>Let’s make</span><span>it <span class="f-grenze accent">loud.</span></span></h1>
+<p class="contact__lede">Got a vision? Let’s bring it to life.</p>
+</div>
+<div class="contact__mail">
+<span class="f-mono">Rather use your own mail app?</span>
+<a class="mail-link" href="mailto:hribar.hal@gmail.com">hribar.hal@gmail.com</a>
+</div>
+</section>
+
+<section class="contact__form" aria-labelledby="form-title">
+<form class="form" id="brief" action="mailto:hribar.hal@gmail.com" method="POST" enctype="text/plain" novalidate>
+<div>
+<h2 class="f-anton" id="form-title">Send the brief.</h2>
+<p class="form__note">Fields marked * are required.</p>
+</div>
+
+<fieldset>
+<legend class="f-cond">What do you need? *</legend>
+<div class="chips" id="need-group" aria-describedby="need-error">
+<label class="chip"><input type="radio" name="need" value="Exclusive beat"><span>Exclusive beat</span></label>
+<label class="chip"><input type="radio" name="need" value="Custom production"><span>Custom production</span></label>
+<label class="chip"><input type="radio" name="need" value="Collab"><span>Collab</span></label>
+<label class="chip"><input type="radio" name="need" value="Something else"><span>Something else</span></label>
+</div>
+<span class="error" id="need-error" role="alert"></span>
+</fieldset>
+
+<div class="row">
+<div class="field">
+<label class="label f-cond" for="name">Name *</label>
+<input class="input" id="name" name="name" type="text" autocomplete="name" placeholder="Your name" aria-describedby="name-error" required>
+<span class="error" id="name-error" role="alert"></span>
+</div>
+<div class="field">
+<label class="label f-cond" for="email">Email *</label>
+<input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-error" required>
+<span class="error" id="email-error" role="alert"></span>
+</div>
+</div>
+
+<div class="row">
+<div class="field">
+<label class="label f-cond" for="artist">Artist / project</label>
+<input class="input" id="artist" name="artist" type="text" placeholder="Optional">
+</div>
+<div class="field">
+<label class="label f-cond" for="links">Links / references</label>
+<input class="input" id="links" name="links" type="text" placeholder="Spotify, YouTube, SoundCloud…">
+</div>
+</div>
+
+<div class="field">
+<label class="label f-cond" for="message">The idea *</label>
+<textarea class="input" id="message" name="message" rows="6" placeholder="The sound you’re chasing, the deadline, anything that helps." aria-describedby="message-help message-error" required></textarea>
+<div class="msg-meta">
+<span class="error" id="message-error" role="alert"></span>
+<span class="counter" id="message-help">0 / 20 min</span>
+</div>
+</div>
+
+<div class="honey" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+
+<div class="form__actions">
+<button class="btn-send" type="submit">Send it</button>
+<span class="form__status" id="form-status" role="status" aria-live="polite">Goes straight to Cloud’s inbox.</span>
+</div>
+</form>
+
+<div class="success" id="success" role="status" tabindex="-1" hidden>
+<div class="success__disc" aria-hidden="true"></div>
+<h2 class="f-anton">Sent.</h2>
+<p>Thanks, <span id="success-name"></span>. Your brief is with JustCloud. The reply will come to <span id="success-email" style="color: var(--text)"></span>.</p>
+<div class="success__actions">
+<button class="btn-ghost" type="button" id="send-another">Send another</button>
+<a class="link-line" href="index.html">Back to the beats</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<svg class="grain" aria-hidden="true"><filter id="paperFoot"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#paperFoot)"/></svg>
+<div class="pad-x footer__inner f-mono">
+<a class="footer__logo f-anton" href="index.html">JUSTCLOUD®</a>
+<span class="footer__phrase f-grenze">Go crazy on it.</span>
+<span>Independent sound. No compromise.</span>
+<span>© 2026 JustCloud</span>
+</div>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
